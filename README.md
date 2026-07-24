@@ -1,10 +1,15 @@
 # 🚖 OM Sakthi Travels — "Miles Full of Smiles"
 
+[![Netlify Status](https://img.shields.io/badge/Netlify-Deployed-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://splendorous-strudel-9dfaee.netlify.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-gold?style=for-the-badge&logo=googlechrome&logoColor=black)](https://splendorous-strudel-9dfaee.netlify.app/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![WhatsApp API](https://img.shields.io/badge/WhatsApp-Integration-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/918111036803)
+
+🌐 **Live Deployment**: [https://splendorous-strudel-9dfaee.netlify.app/](https://splendorous-strudel-9dfaee.netlify.app/)
 
 **OM Sakthi Travels** is a modern, high-performance web platform designed for premier cab, outstation, airport transfer, family, and business travel services across Tamil Nadu (headquartered serving **Sunguvarchatram**, **Sriperumbudur**, **Kanchipuram**, and surrounding regions).
 
@@ -14,15 +19,28 @@ The website delivers a luxury user experience using custom glassmorphism design 
 
 ## 📋 Table of Contents
 
+- [🌐 Live Demo & Deployment](#-live-demo--deployment)
 - [✨ Key Features](#-key-features)
 - [🛠️ Tech Stack & Architecture](#️-tech-stack--architecture)
 - [🚘 Services & Fleet Offered](#-services--fleet-offered)
 - [📲 WhatsApp Booking Flow](#-whatsapp-booking-flow)
 - [📂 Project Directory Structure](#-project-directory-structure)
-- [🚀 Quick Start & Installation](#-quick-start--installation)
+- [🚀 Quick Start & Local Setup](#-quick-start--local-setup)
 - [🎨 Design Aesthetics & Highlights](#-design-aesthetics--highlights)
 - [📞 Contact & Business Information](#-contact--business-information)
 - [📜 License](#-license)
+
+---
+
+## 🌐 Live Demo & Deployment
+
+The application is deployed live on Netlify and accessible worldwide:
+
+🔗 **Production URL**: [https://splendorous-strudel-9dfaee.netlify.app/](https://splendorous-strudel-9dfaee.netlify.app/)
+
+- ⚡ **Hosting Platform**: Netlify Edge Network
+- 🔒 **Security**: SSL / HTTPS Encrypted
+- 📱 **Compatibility**: Mobile, Tablet, & Desktop Responsive
 
 ---
 
@@ -52,6 +70,7 @@ The website delivers a luxury user experience using custom glassmorphism design 
   - Mouse event listener for lightweight DOM particle effects.
 
 ### **Integrations & Third-Party APIs**
+- **Netlify Hosting**: Automated CDN deployment pipeline.
 - **Google Fonts API**: `Poppins` (Primary UI Sans-Serif) & `Montserrat` (Display Headings & Counter Numbers).
 - **WhatsApp Direct Messaging Protocol**: Direct API link schema (`https://wa.me/918111036803?text=...`).
 - **QR Code Server API**: Dynamic vector/PNG QR code rendering for touchless smartphone scanning.
@@ -112,7 +131,7 @@ Travels/
 
 ---
 
-## 🚀 Quick Start & Installation
+## 🚀 Quick Start & Local Setup
 
 No build steps, node modules, or complex compilation required!
 
@@ -145,6 +164,7 @@ No build steps, node modules, or complex compilation required!
 - **Brand**: OM Sakthi Travels ("Miles Full of Smiles")
 - **Primary Regions**: Sunguvarchatram · Sriperumbudur · Kanchipuram · Tamil Nadu
 - **Phone / WhatsApp**: [+91 8111036803](https://wa.me/918111036803)
+- **Live Netlify App**: [splendorous-strudel-9dfaee.netlify.app](https://splendorous-strudel-9dfaee.netlify.app/)
 - **Availability**: 24/7 / 365 Days
 
 ---
